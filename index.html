@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="เปรียบเทียบประกันทุกประเภท ราคา ความคุ้มครอง จากบริษัทชั้นนำ ค้นหาประกันที่ดีที่สุดสำหรับคุณ">
+<title>ประกันดี.com — เปรียบเทียบประกันทุกประเภท</title>
+
+<!-- Fonts -->
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<style>
+/* ============================================================
+   DESIGN TOKENS
+============================================================ */
+:root {
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+  --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
+  --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
+  --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
+
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem;
+  --space-12: 3rem; --space-16: 4rem; --space-20: 5rem;
+
+  --radius-sm: 0.375rem; --radius-md: 0.5rem; --radius-lg: 0.75rem;
+  --radius-xl: 1rem; --radius-2xl: 1.5rem; --radius-full: 9999px;
+
+  --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --content-default: 1200px;
+
+  --font-display: 'Cabinet Grotesk', 'Helvetica Neue', sans-serif;
+  --font-body:    'Satoshi', 'Helvetica Neue', sans-serif;
+}
+
+:root, [data-theme="light"] {
+  --color-bg:             #f4f6fb;
+  --color-surface:        #ffffff;
+  --color-surface-2:      #f8f9fd;
+  --color-surface-offset: #eef1f8;
+  --color-border:         #dde2ef;
+  --color-divider:        #e8ecf4;
+  --color-text:           #1a1f36;
+  --color-text-muted:     #6b7280;
+  --color-text-faint:     #b0b8cc;
+  --color-text-inverse:   #ffffff;
+  --color-primary:        #1a4fe8;
+  --color-primary-hover:  #1340cc;
+  --color-primary-active: #0d30a0;
+  --color-primary-light:  #e8eefb;
+  --color-accent:         #00b4d8;
+  --color-success:        #22c55e;
+  --color-warning:        #f59e0b;
+  --color-error:          #ef4444;
+  --shadow-sm: 0 1px 3px rgba(26,31,54,0.06);
+  --shadow-md: 0 4px 16px rgba(26,31,54,0.09);
+  --shadow-lg: 0 8px 32px rgba(26,31,54,0.13);
+  --shadow-card: 0 2px 8px rgba(26,31,54,0.07), 0 0 0 1px rgba(26,31,54,0.04);
+}
+
+[data-theme="dark"] {
+  --color-bg:             #0f1219;
+  --color-surface:        #171c28;
+  --color-surface-2:      #1d2333;
+  --color-surface-offset: #1a2030;
+  --color-border:         #2a3148;
+  --color-divider:        #222840;
+  --color-text:           #e2e8f0;
+  --color-text-muted:     #94a3b8;
+  --color-text-faint:     #475569;
+  --color-text-inverse:   #0f1219;
+  --color-primary:        #4d80f0;
+  --color-primary-hover:  #3b6be0;
+  --color-primary-active: #2a55cc;
+  --color-primary-light:  #1e2d4d;
+  --color-accent:         #38bdf8;
+  --color-success:        #4ade80;
+  --color-warning:        #fbbf24;
+  --color-error:          #f87171;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.25);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.35);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.45);
+  --shadow-card: 0 2px 8px rgba(0,0,0,0.3), 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg: #0f1219; --color-surface: #171c28; --color-surface-2: #1d2333;
+    --color-surface-offset: #1a2030; --color-border: #2a3148; --color-divider: #222840;
+    --color-text: #e2e8f0; --color-text-muted: #94a3b8; --color-text-faint: #475569;
+    --color-text-inverse: #0f1219; --color-primary: #4d80f0; --color-primary-hover: #3b6be0;
+    --color-primary-active: #2a55cc; --color-primary-light: #1e2d4d; --color-accent: #38bdf8;
+    --color-success: #4ade80; --color-warning: #fbbf24; --color-error: #f87171;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.25); --shadow-md: 0 4px 16px rgba(0,0,0,0.35);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.45);
+    --shadow-card: 0 2px 8px rgba(0,0,0,0.3), 0 0 0 1px rgba(255,255,255,0.04);
+  }
+}
+
+/* ============================================================
+   BASE
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--space-20);
+}
+body {
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+img, svg { display: block; max-width: 100%; }
+button { cursor: pointer; background: none; border: none; font: inherit; color: inherit; }
+a { color: inherit; text-decoration: none; }
+input, select { font: inherit; color: inherit; }
+::selection { background: rgba(26,79,232,0.15); }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; border-radius: var(--radius-sm); }
+a, button, [role="button"] { transition: color var(--transition), background var(--transition), box-shadow var(--transition), transform var(--transition), border-color var(--transition); }
+
+/* ============================================================
+   NAVBAR
+============================================================ */
+.navbar {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(12px);
+}
+.nav-inner {
+  max-width: var(--content-default);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-6);
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+}
+.nav-logo {
+  display: flex; align-items: center; gap: var(--space-3);
+  font-family: var(--font-display); font-size: var(--text-lg); font-weight: 800;
+  color: var(--color-primary); letter-spacing: -0.02em;
+}
+.nav-logo svg { width: 36px; height: 36px; flex-shrink: 0; }
+.nav-actions { display: flex; align-items: center; gap: var(--space-3); }
+.btn-theme {
+  width: 40px; height: 40px;
+  border-radius: var(--radius-full);
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-surface-offset);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+.btn-theme:hover { background: var(--color-primary-light); color: var(--color-primary); }
+.btn-admin {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm); font-weight: 600;
+  background: var(--color-primary); color: var(--color-text-inverse);
+  border: none;
+}
+.btn-admin:hover { background: var(--color-primary-hover); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+
+/* ============================================================
+   HERO
+============================================================ */
+.hero {
+  background: linear-gradient(135deg, #1a4fe8 0%, #0d30a0 50%, #062478 100%);
+  padding: clamp(var(--space-12), 8vw, var(--space-20)) var(--space-6);
+  text-align: center; position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,180,216,0.25) 0%, transparent 70%);
+}
+.hero::after {
+  content: ''; position: absolute; bottom: -2px; left: 0; right: 0; height: 80px;
+  background: var(--color-bg);
+  clip-path: ellipse(60% 100% at 50% 100%);
+}
+.hero-inner { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  background: rgba(255,255,255,0.15); color: #fff;
+  font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  padding: var(--space-1) var(--space-4); border-radius: var(--radius-full);
+  border: 1px solid rgba(255,255,255,0.2); margin-bottom: var(--space-6);
+}
+.hero h1 {
+  font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 800;
+  color: #fff; line-height: 1.15; letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+.hero h1 span { color: #7eb3ff; }
+.hero-sub {
+  font-size: var(--text-base); color: rgba(255,255,255,0.75);
+  margin-bottom: var(--space-8); max-width: 520px; margin-left: auto; margin-right: auto;
+}
+.hero-stats {
+  display: flex; justify-content: center; gap: var(--space-8); flex-wrap: wrap;
+  margin-bottom: var(--space-8);
+}
+.stat-item { text-align: center; }
+.stat-num {
+  font-family: var(--font-display); font-size: var(--text-xl); font-weight: 800;
+  color: #fff; line-height: 1.1;
+}
+.stat-label { font-size: var(--text-xs); color: rgba(255,255,255,0.6); margin-top: var(--space-1); }
+
+/* ============================================================
+   SEARCH BAR
+============================================================ */
+.search-wrap {
+  background: var(--color-surface);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-3);
+  display: flex; align-items: center; gap: var(--space-3);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border);
+  position: relative; z-index: 2;
+  max-width: 600px; margin: 0 auto;
+}
+.search-wrap svg { color: var(--color-text-muted); flex-shrink: 0; width: 20px; height: 20px; margin-left: var(--space-2); }
+.search-wrap input {
+  flex: 1; border: none; outline: none; background: transparent;
+  font-size: var(--text-base); color: var(--color-text);
+}
+.search-wrap input::placeholder { color: var(--color-text-faint); }
+.btn-search {
+  background: var(--color-primary); color: #fff;
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-xl); font-size: var(--text-sm); font-weight: 700;
+  border: none; white-space: nowrap; flex-shrink: 0;
+}
+.btn-search:hover { background: var(--color-primary-hover); }
+
+/* ============================================================
+   MAIN CONTENT
+============================================================ */
+.main { max-width: var(--content-default); margin: 0 auto; padding: var(--space-10) var(--space-6); }
+
+/* Category tabs */
+.category-row {
+  display: flex; gap: var(--space-3); flex-wrap: wrap;
+  margin-bottom: var(--space-8); align-items: center;
+}
+.cat-tab {
+  display: flex; align-items: center; gap: var(--space-2);
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm); font-weight: 600;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.cat-tab .cat-icon { font-size: 1.1em; }
+.cat-tab:hover { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-light); }
+.cat-tab.active {
+  background: var(--color-primary); color: #fff; border-color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(26,79,232,0.3);
+}
+
+/* Sort/filter bar */
+.filter-bar {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-divider);
+}
+.result-count { font-size: var(--text-sm); color: var(--color-text-muted); }
+.result-count span { font-weight: 700; color: var(--color-text); }
+.sort-group { display: flex; align-items: center; gap: var(--space-3); }
+.sort-label { font-size: var(--text-sm); color: var(--color-text-muted); }
+.sort-select {
+  padding: var(--space-2) var(--space-4); border-radius: var(--radius-full);
+  border: 1.5px solid var(--color-border); background: var(--color-surface);
+  font-size: var(--text-sm); font-weight: 600; cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236b7280' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 12px center;
+  padding-right: 2rem;
+}
+.sort-select:hover { border-color: var(--color-primary); }
+
+/* ============================================================
+   CARDS GRID
+============================================================ */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-5);
+}
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-2xl);
+  border: 1.5px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+/* Card header */
+.card-header {
+  padding: var(--space-5) var(--space-5) 0;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3);
+}
+.company-logo {
+  width: 52px; height: 52px; border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface-offset);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: var(--text-xs); font-weight: 800;
+  color: var(--color-primary); letter-spacing: 0;
+  flex-shrink: 0;
+}
+.card-title-group { flex: 1; }
+.company-name { font-size: var(--text-xs); color: var(--color-text-muted); font-weight: 600; margin-bottom: var(--space-1); }
+.plan-name {
+  font-family: var(--font-display); font-size: var(--text-base); font-weight: 800;
+  color: var(--color-text); line-height: 1.2;
+}
+.badge {
+  font-size: var(--text-xs); font-weight: 700; padding: 3px var(--space-3);
+  border-radius: var(--radius-full); color: #fff; flex-shrink: 0;
+  align-self: flex-start;
+}
+
+/* Card price */
+.card-price {
+  padding: var(--space-3) var(--space-5) var(--space-4);
+  display: flex; align-items: baseline; gap: var(--space-2);
+}
+.price-main {
+  font-family: var(--font-display); font-size: var(--text-xl); font-weight: 800;
+  color: var(--color-primary); line-height: 1;
+}
+.price-note { font-size: var(--text-xs); color: var(--color-text-muted); }
+
+/* Card coverage table */
+.card-coverage {
+  padding: 0 var(--space-5);
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
+}
+.coverage-item {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-divider);
+  font-size: var(--text-sm);
+}
+.coverage-item:last-child { border-bottom: none; }
+.coverage-label { color: var(--color-text-muted); flex: 1; }
+.coverage-value { font-weight: 700; color: var(--color-text); text-align: right; max-width: 55%; }
+
+/* Highlights */
+.card-highlights { padding: var(--space-3) var(--space-5); display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.highlight-tag {
+  font-size: var(--text-xs); font-weight: 600;
+  background: var(--color-primary-light); color: var(--color-primary);
+  padding: 3px var(--space-3); border-radius: var(--radius-full);
+  border: 1px solid rgba(26,79,232,0.15);
+}
+
+/* Rating */
+.card-rating {
+  padding: 0 var(--space-5) var(--space-3);
+  display: flex; align-items: center; gap: var(--space-2);
+}
+.stars { display: flex; gap: 2px; }
+.star { width: 14px; height: 14px; color: #f59e0b; }
+.rating-num { font-size: var(--text-xs); font-weight: 700; color: var(--color-text); }
+.rating-count { font-size: var(--text-xs); color: var(--color-text-faint); }
+
+/* CTA */
+.card-cta { padding: var(--space-4) var(--space-5); margin-top: auto; }
+.btn-cta {
+  display: flex; align-items: center; justify-content: center; gap: var(--space-2);
+  width: 100%;
+  background: var(--color-primary); color: #fff;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-xl); font-size: var(--text-sm); font-weight: 700;
+  border: none; letter-spacing: 0.01em;
+}
+.btn-cta:hover { background: var(--color-primary-hover); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(26,79,232,0.35); }
+.btn-cta svg { width: 16px; height: 16px; }
+
+/* No results */
+.no-results {
+  text-align: center; padding: var(--space-16) var(--space-6);
+  color: var(--color-text-muted); font-size: var(--text-base);
+  grid-column: 1 / -1;
+}
+.no-results .icon { font-size: 3rem; margin-bottom: var(--space-4); }
+
+/* ============================================================
+   COMPARE PANEL
+============================================================ */
+.compare-float {
+  position: fixed; bottom: var(--space-6); left: 50%; transform: translateX(-50%);
+  background: var(--color-text); color: var(--color-text-inverse);
+  border-radius: var(--radius-full);
+  padding: var(--space-3) var(--space-6);
+  display: flex; align-items: center; gap: var(--space-4);
+  box-shadow: var(--shadow-lg);
+  font-size: var(--text-sm); font-weight: 600;
+  z-index: 200;
+  opacity: 0; pointer-events: none;
+  transition: opacity var(--transition), transform var(--transition);
+  transform: translateX(-50%) translateY(20px);
+  white-space: nowrap;
+}
+.compare-float.visible {
+  opacity: 1; pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+.btn-compare-go {
+  background: var(--color-primary); color: #fff;
+  padding: var(--space-1) var(--space-4); border-radius: var(--radius-full);
+  font-size: var(--text-xs); font-weight: 700;
+}
+.btn-compare-clear { color: rgba(255,255,255,0.6); font-size: var(--text-xs); }
+.btn-compare-clear:hover { color: #fff; }
+
+/* ============================================================
+   COMPARISON MODAL
+============================================================ */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  z-index: 300; display: flex; align-items: center; justify-content: center;
+  padding: var(--space-6);
+  opacity: 0; pointer-events: none; transition: opacity var(--transition);
+}
+.modal-overlay.open { opacity: 1; pointer-events: auto; }
+.modal-box {
+  background: var(--color-surface);
+  border-radius: var(--radius-2xl);
+  max-width: 960px; width: 100%;
+  max-height: 85vh; overflow: auto;
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-8);
+  transform: scale(0.95); transition: transform var(--transition);
+}
+.modal-overlay.open .modal-box { transform: scale(1); }
+.modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: var(--space-6);
+}
+.modal-title {
+  font-family: var(--font-display); font-size: var(--text-xl); font-weight: 800;
+  color: var(--color-text);
+}
+.btn-close {
+  width: 36px; height: 36px; border-radius: var(--radius-full);
+  background: var(--color-surface-offset); color: var(--color-text-muted);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem; line-height: 1;
+}
+.btn-close:hover { background: var(--color-error); color: #fff; }
+
+.compare-table { width: 100%; border-collapse: collapse; }
+.compare-table th, .compare-table td {
+  padding: var(--space-3) var(--space-4); text-align: left;
+  border-bottom: 1px solid var(--color-divider);
+  vertical-align: top; font-size: var(--text-sm);
+}
+.compare-table th {
+  background: var(--color-surface-offset); font-weight: 700;
+  color: var(--color-text);
+}
+.compare-table td:first-child { color: var(--color-text-muted); font-weight: 500; width: 140px; }
+.compare-table tr:last-child td { border-bottom: none; }
+.compare-table .plan-header { background: var(--color-primary-light); }
+.compare-table .plan-name-cell {
+  font-family: var(--font-display); font-weight: 800; color: var(--color-primary);
+}
+
+/* ============================================================
+   HOW IT WORKS SECTION
+============================================================ */
+.how-section {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: clamp(var(--space-12), 6vw, var(--space-16)) var(--space-6);
+  margin-top: var(--space-16);
+}
+.how-inner { max-width: var(--content-default); margin: 0 auto; }
+.section-title {
+  font-family: var(--font-display); font-size: var(--text-xl); font-weight: 800;
+  color: var(--color-text); text-align: center; margin-bottom: var(--space-10);
+}
+.steps-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-8); text-align: center;
+}
+.step-icon {
+  width: 56px; height: 56px; border-radius: var(--radius-xl);
+  background: var(--color-primary-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; margin: 0 auto var(--space-4);
+}
+.step-title { font-family: var(--font-display); font-weight: 700; font-size: var(--text-base); margin-bottom: var(--space-2); }
+.step-desc { font-size: var(--text-sm); color: var(--color-text-muted); max-width: 220px; margin: 0 auto; }
+
+/* ============================================================
+   FOOTER
+============================================================ */
+footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-8) var(--space-6);
+  text-align: center;
+}
+.footer-inner { max-width: var(--content-default); margin: 0 auto; }
+.footer-logo { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 800; color: var(--color-primary); margin-bottom: var(--space-2); }
+.footer-links { display: flex; justify-content: center; gap: var(--space-6); flex-wrap: wrap; margin-bottom: var(--space-6); }
+.footer-links a { font-size: var(--text-sm); color: var(--color-text-muted); }
+.footer-links a:hover { color: var(--color-primary); }
+.footer-copy { font-size: var(--text-xs); color: var(--color-text-faint); }
+.footer-credit { font-size: var(--text-xs); color: var(--color-text-faint); margin-top: var(--space-3); }
+.footer-credit a { color: var(--color-text-faint); }
+.footer-credit a:hover { color: var(--color-primary); }
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 640px) {
+  .nav-inner { padding: var(--space-3) var(--space-4); }
+  .hero { padding: var(--space-10) var(--space-4) var(--space-12); }
+  .hero-stats { gap: var(--space-6); }
+  .main { padding: var(--space-8) var(--space-4); }
+  .cards-grid { grid-template-columns: 1fr; }
+  .filter-bar { flex-direction: column; align-items: flex-start; }
+  .modal-box { padding: var(--space-5); }
+  .compare-table { font-size: var(--text-xs); }
+}
+
+/* ============================================================
+   ADMIN INDICATOR
+============================================================ */
+.admin-bar {
+  display: none;
+  background: #1a4fe8;
+  color: #fff;
+  font-size: var(--text-xs); font-weight: 600;
+  text-align: center;
+  padding: var(--space-2) var(--space-4);
+  letter-spacing: 0.04em;
+}
+.admin-bar.visible { display: block; }
+.edit-link-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: var(--text-xs); font-weight: 600;
+  color: var(--color-primary); background: var(--color-primary-light);
+  padding: 2px var(--space-2); border-radius: var(--radius-full);
+  border: 1px solid rgba(26,79,232,0.2);
+  margin-top: var(--space-2);
+  cursor: pointer;
+}
+.edit-link-btn:hover { background: var(--color-primary); color: #fff; }
+</style>
+</head>
+<body>
+
+<!-- Admin Bar -->
+<div class="admin-bar" id="adminBar">⚙️ โหมดแอดมิน — คลิก "แก้ไขลิ้งค์" บนการ์ดเพื่อเปลี่ยน Affiliate Link</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <svg viewBox="0 0 36 36" fill="none" aria-label="ประกันดี logo">
+        <rect width="36" height="36" rx="10" fill="#1a4fe8"/>
+        <path d="M18 7 L28 12 L28 20 C28 25 23 29 18 31 C13 29 8 25 8 20 L8 12 Z" fill="none" stroke="white" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M13 18.5 L16.5 22 L23 15" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      ประกันดี
+    </a>
+    <div class="nav-actions">
+      <button class="btn-theme" data-theme-toggle aria-label="Toggle dark mode">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="btn-admin" onclick="toggleAdmin()">⚙️ แอดมิน</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">🛡️ เปรียบเทียบประกันง่ายกว่าที่เคย</div>
+    <h1>เลือกประกัน<span>ที่ใช่</span><br>สำหรับคุณ</h1>
+    <p class="hero-sub">เปรียบเทียบประกันทุกประเภทจากบริษัทชั้นนำ<br>ราคาชัด ความคุ้มครองครบ ตัดสินใจง่าย</p>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" id="planCount">10+</div>
+        <div class="stat-label">แผนประกัน</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">บริษัทประกัน</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">6</div>
+        <div class="stat-label">ประเภทประกัน</div>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="searchInput" placeholder="ค้นหาประกัน บริษัท หรือแผน..." oninput="filterPlans()">
+      <button class="btn-search" onclick="filterPlans()">ค้นหา</button>
+    </div>
+  </div>
+</section>
+
+<!-- Main -->
+<main class="main" id="plans">
+  <!-- Category Tabs -->
+  <div class="category-row" id="categoryRow"></div>
+
+  <!-- Filter Bar -->
+  <div class="filter-bar">
+    <div class="result-count">แสดง <span id="resultCount">0</span> แผนประกัน</div>
+    <div class="sort-group">
+      <span class="sort-label">เรียงตาม:</span>
+      <select class="sort-select" id="sortSelect" onchange="sortAndRender()">
+        <option value="default">แนะนำ</option>
+        <option value="price-asc">ราคา: น้อย → มาก</option>
+        <option value="price-desc">ราคา: มาก → น้อย</option>
+        <option value="rating">คะแนนสูงสุด</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="cards-grid" id="cardsGrid"></div>
+</main>
+
+<!-- How It Works -->
+<section class="how-section">
+  <div class="how-inner">
+    <h2 class="section-title">วิธีใช้งาน 3 ขั้นตอน</h2>
+    <div class="steps-grid">
+      <div>
+        <div class="step-icon">🔍</div>
+        <div class="step-title">เลือกประเภทประกัน</div>
+        <p class="step-desc">เลือกประเภทประกันที่คุณต้องการ เช่น รถยนต์ สุขภาพ หรือชีวิต</p>
+      </div>
+      <div>
+        <div class="step-icon">📊</div>
+        <div class="step-title">เปรียบเทียบแผน</div>
+        <p class="step-desc">ดูรายละเอียดความคุ้มครอง ราคา และรีวิวจากผู้ใช้จริง</p>
+      </div>
+      <div>
+        <div class="step-icon">✅</div>
+        <div class="step-title">คลิกสมัครทันที</div>
+        <p class="step-desc">กดสมัครเพื่อไปยังหน้าสมัครของบริษัทประกันโดยตรง ปลอดภัย 100%</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Compare Float Bar -->
+<div class="compare-float" id="compareFloat">
+  <span id="compareCount">0</span> รายการที่เลือก
+  <button class="btn-compare-go" onclick="openCompareModal()">เปรียบเทียบ →</button>
+  <button class="btn-compare-clear" onclick="clearCompare()">ล้าง</button>
+</div>
+
+<!-- Compare Modal -->
+<div class="modal-overlay" id="compareModal" onclick="closeCompareModal(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 class="modal-title">เปรียบเทียบแผนประกัน</h2>
+      <button class="btn-close" onclick="closeCompareModalDirect()">✕</button>
+    </div>
+    <div id="compareTableWrap"></div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">🛡️ ประกันดี</div>
+    <div class="footer-links">
+      <a href="#">หน้าหลัก</a>
+      <a href="#">เงื่อนไขการใช้งาน</a>
+      <a href="#">นโยบายความเป็นส่วนตัว</a>
+      <a href="#">ติดต่อเรา</a>
+    </div>
+    <p class="footer-copy">© 2026 ประกันดี — เปรียบเทียบประกันทุกประเภท ข้อมูลเพื่อการตัดสินใจเท่านั้น</p>
+    <p class="footer-credit"><a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a></p>
+  </div>
+</footer>
+
+<!-- Admin Modal for editing links -->
+<div class="modal-overlay" id="adminModal" onclick="closeAdminModal(event)">
+  <div class="modal-box" style="max-width:480px">
+    <div class="modal-header">
+      <h2 class="modal-title">✏️ แก้ไข Affiliate Link</h2>
+      <button class="btn-close" onclick="closeAdminModalDirect()">✕</button>
+    </div>
+    <div id="adminModalContent"></div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="data.js"></script>
+<script>
+// ============================================================
+// STATE
+// ============================================================
+let currentCategory = 'all';
+let compareList = [];
+let isAdmin = false;
+let searchQuery = '';
+let sortMode = 'default';
+
+// ============================================================
+// INIT
+// ============================================================
+document.addEventListener('DOMContentLoaded', () => {
+  initTheme();
+  renderCategories();
+  filterPlans();
+  document.getElementById('planCount').textContent = INSURANCE_DATA.plans.length + '+';
+});
+
+// ============================================================
+// THEME
+// ============================================================
+function initTheme() {
+  const toggle = document.querySelector('[data-theme-toggle]');
+  const root = document.documentElement;
+  let dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  root.setAttribute('data-theme', dark ? 'dark' : 'light');
+  updateThemeIcon(toggle, dark);
+  toggle.addEventListener('click', () => {
+    dark = !dark;
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    updateThemeIcon(toggle, dark);
+  });
+}
+function updateThemeIcon(btn, dark) {
+  btn.innerHTML = dark
+    ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+    : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+}
+
+// ============================================================
+// ADMIN
+// ============================================================
+function toggleAdmin() {
+  isAdmin = !isAdmin;
+  document.getElementById('adminBar').classList.toggle('visible', isAdmin);
+  filterPlans();
+}
+
+// ============================================================
+// CATEGORIES
+// ============================================================
+function renderCategories() {
+  const row = document.getElementById('categoryRow');
+  const all = { id: 'all', label: 'ทั้งหมด', icon: '🗂️' };
+  const cats = [all, ...INSURANCE_DATA.categories];
+  row.innerHTML = cats.map(c => `
+    <button class="cat-tab ${c.id === currentCategory ? 'active' : ''}"
+      onclick="selectCategory('${c.id}')">
+      <span class="cat-icon">${c.icon}</span>
+      <span>${c.label}</span>
+    </button>
+  `).join('');
+}
+
+function selectCategory(id) {
+  currentCategory = id;
+  renderCategories();
+  filterPlans();
+  document.getElementById('plans').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// ============================================================
+// FILTER & SORT
+// ============================================================
+function filterPlans() {
+  searchQuery = document.getElementById('searchInput').value.toLowerCase().trim();
+  sortMode = document.getElementById('sortSelect').value;
+  let plans = INSURANCE_DATA.plans.filter(p => {
+    const matchCat = currentCategory === 'all' || p.category === currentCategory;
+    const matchSearch = !searchQuery ||
+      p.company.toLowerCase().includes(searchQuery) ||
+      p.plan.toLowerCase().includes(searchQuery) ||
+      p.coverage.some(c => c.label.toLowerCase().includes(searchQuery) || c.value.toLowerCase().includes(searchQuery));
+    return matchCat && matchSearch;
+  });
+  sortAndRender(plans);
+}
+
+function sortAndRender(plans) {
+  sortMode = document.getElementById('sortSelect').value;
+  if (!plans) {
+    plans = INSURANCE_DATA.plans.filter(p => {
+      const matchCat = currentCategory === 'all' || p.category === currentCategory;
+      return matchCat;
+    });
+  }
+  if (sortMode === 'price-asc') plans.sort((a,b) => a.pricePerYear - b.pricePerYear);
+  else if (sortMode === 'price-desc') plans.sort((a,b) => b.pricePerYear - a.pricePerYear);
+  else if (sortMode === 'rating') plans.sort((a,b) => b.rating - a.rating);
+
+  document.getElementById('resultCount').textContent = plans.length;
+  renderCards(plans);
+}
+
+// ============================================================
+// RENDER CARDS
+// ============================================================
+function renderCards(plans) {
+  const grid = document.getElementById('cardsGrid');
+  if (plans.length === 0) {
+    grid.innerHTML = `<div class="no-results"><div class="icon">🔍</div>ไม่พบแผนประกันที่ตรงกับเงื่อนไขของคุณ<br><small>ลองเปลี่ยนคำค้นหาหรือเลือกประเภทอื่น</small></div>`;
+    return;
+  }
+  grid.innerHTML = plans.map(plan => renderCard(plan)).join('');
+}
+
+function renderCard(p) {
+  const stars = renderStars(p.rating);
+  const inCompare = compareList.includes(p.id);
+  const coverageRows = p.coverage.slice(0,5).map(c =>
+    `<div class="coverage-item"><span class="coverage-label">${c.label}</span><span class="coverage-value">${c.value}</span></div>`
+  ).join('');
+  const tags = p.highlights.map(h => `<span class="highlight-tag">✓ ${h}</span>`).join('');
+
+  const adminBtn = isAdmin
+    ? `<button class="edit-link-btn" onclick="openAdminModal('${p.id}')">✏️ แก้ไขลิ้งค์</button>`
+    : '';
+
+  return `
+    <div class="card" id="card-${p.id}">
+      <div class="card-header">
+        <div class="company-logo" style="color:${p.badgeColor}">${p.companyLogo}</div>
+        <div class="card-title-group">
+          <div class="company-name">${p.company}</div>
+          <div class="plan-name">${p.plan}</div>
+          ${adminBtn}
+        </div>
+        <span class="badge" style="background:${p.badgeColor}">${p.badge}</span>
+      </div>
+      <div class="card-price">
+        <span class="price-main">${p.priceLabel.replace('เริ่มต้น','').replace('บาท/ปี','').replace('บาท/ทริป','').trim()}</span>
+        <span class="price-note">${p.priceLabel.includes('ปี') ? 'บาท/ปี' : p.priceLabel.includes('เดือน') ? 'บาท/เดือน' : 'บาท/ทริป'}</span>
+      </div>
+      <div class="card-coverage">${coverageRows}</div>
+      <div class="card-highlights">${tags}</div>
+      <div class="card-rating">
+        <div class="stars">${stars}</div>
+        <span class="rating-num">${p.rating}</span>
+        <span class="rating-count">(${p.reviews.toLocaleString()} รีวิว)</span>
+        <button onclick="toggleCompare('${p.id}')" style="margin-left:auto;font-size:var(--text-xs);font-weight:600;padding:3px 10px;border-radius:var(--radius-full);border:1.5px solid var(--color-border);background:${inCompare ? 'var(--color-primary)' : 'transparent'};color:${inCompare ? '#fff' : 'var(--color-text-muted)'};" id="cmp-btn-${p.id}">
+          ${inCompare ? '✓ เลือกแล้ว' : '+ เปรียบเทียบ'}
+        </button>
+      </div>
+      <div class="card-cta">
+        <a href="${p.affiliateLink}" target="_blank" rel="noopener noreferrer" class="btn-cta" onclick="trackClick('${p.id}')">
+          ดูรายละเอียด & สมัคร
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  `;
+}
+
+function renderStars(rating) {
+  let html = '';
+  for (let i = 1; i <= 5; i++) {
+    const fill = i <= Math.floor(rating) ? '#f59e0b' : (i - 0.5 <= rating ? '#f59e0b' : '#dde2ef');
+    html += `<svg class="star" viewBox="0 0 24 24" fill="${fill}"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`;
+  }
+  return html;
+}
+
+// ============================================================
+// COMPARE
+// ============================================================
+function toggleCompare(id) {
+  if (compareList.includes(id)) {
+    compareList = compareList.filter(x => x !== id);
+  } else {
+    if (compareList.length >= 3) {
+      alert('เปรียบเทียบได้สูงสุด 3 แผน กรุณาลบแผนเดิมออกก่อน');
+      return;
+    }
+    compareList.push(id);
+  }
+  updateCompareFloat();
+  filterPlans(); // re-render buttons
+}
+
+function updateCompareFloat() {
+  const float = document.getElementById('compareFloat');
+  document.getElementById('compareCount').textContent = compareList.length;
+  float.classList.toggle('visible', compareList.length >= 2);
+}
+
+function clearCompare() {
+  compareList = [];
+  updateCompareFloat();
+  filterPlans();
+}
+
+function openCompareModal() {
+  const plans = compareList.map(id => INSURANCE_DATA.plans.find(p => p.id === id)).filter(Boolean);
+  if (plans.length < 2) return;
+  const allKeys = [...new Set(plans.flatMap(p => p.coverage.map(c => c.label)))];
+  const headers = plans.map(p => `<th class="plan-header"><div class="plan-name-cell">${p.plan}</div><div style="font-size:var(--text-xs);color:var(--color-text-muted);font-weight:500">${p.company}</div></th>`).join('');
+  const rows = allKeys.map(key => {
+    const cells = plans.map(p => {
+      const c = p.coverage.find(x => x.label === key);
+      return `<td>${c ? c.value : '<span style="color:var(--color-text-faint)">—</span>'}</td>`;
+    }).join('');
+    return `<tr><td>${key}</td>${cells}</tr>`;
+  });
+  const priceRow = `<tr><td>ราคา</td>${plans.map(p=>`<td style="font-weight:700;color:var(--color-primary)">${p.priceLabel}</td>`).join('')}</tr>`;
+  const ratingRow = `<tr><td>คะแนน</td>${plans.map(p=>`<td>${renderStars(p.rating)} ${p.rating}</td>`).join('')}</tr>`;
+  const ctaRow = `<tr><td>สมัคร</td>${plans.map(p=>`<td><a href="${p.affiliateLink}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;background:var(--color-primary);color:#fff;padding:6px 14px;border-radius:var(--radius-full);font-size:var(--text-xs);font-weight:700;">สมัครเลย →</a></td>`).join('')}</tr>`;
+  document.getElementById('compareTableWrap').innerHTML = `
+    <div style="overflow-x:auto">
+      <table class="compare-table">
+        <thead><tr><th>รายการ</th>${headers}</tr></thead>
+        <tbody>${priceRow}${rows.join('')}${ratingRow}${ctaRow}</tbody>
+      </table>
+    </div>`;
+  document.getElementById('compareModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCompareModal(e) { if (e.target === e.currentTarget) closeCompareModalDirect(); }
+function closeCompareModalDirect() {
+  document.getElementById('compareModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ============================================================
+// ADMIN — EDIT AFFILIATE LINKS
+// ============================================================
+function openAdminModal(id) {
+  const plan = INSURANCE_DATA.plans.find(p => p.id === id);
+  if (!plan) return;
+  document.getElementById('adminModalContent').innerHTML = `
+    <div style="margin-bottom:var(--space-4)">
+      <div style="font-size:var(--text-sm);color:var(--color-text-muted);margin-bottom:var(--space-2)">แผน</div>
+      <div style="font-weight:700">${plan.company} — ${plan.plan}</div>
+    </div>
+    <div style="margin-bottom:var(--space-6)">
+      <label style="font-size:var(--text-sm);font-weight:600;display:block;margin-bottom:var(--space-2)">Affiliate Link</label>
+      <input type="url" id="newLink" value="${plan.affiliateLink}"
+        style="width:100%;padding:var(--space-3) var(--space-4);border:1.5px solid var(--color-border);border-radius:var(--radius-lg);background:var(--color-surface-offset);font-size:var(--text-sm);color:var(--color-text);"
+        placeholder="https://...">
+      <div style="font-size:var(--text-xs);color:var(--color-text-faint);margin-top:var(--space-2)">* การเปลี่ยนลิ้งค์ในที่นี้จะมีผลเฉพาะ session นี้ หากต้องการเปลี่ยนถาวร ให้แก้ไขไฟล์ data.js</div>
+    </div>
+    <div style="display:flex;gap:var(--space-3)">
+      <button onclick="saveAffiliateLink('${id}')"
+        style="flex:1;padding:var(--space-3);background:var(--color-primary);color:#fff;border-radius:var(--radius-lg);font-weight:700;font-size:var(--text-sm);">
+        💾 บันทึก
+      </button>
+      <button onclick="closeAdminModalDirect()"
+        style="padding:var(--space-3) var(--space-5);border:1.5px solid var(--color-border);border-radius:var(--radius-lg);font-size:var(--text-sm);">
+        ยกเลิก
+      </button>
+    </div>
+  `;
+  document.getElementById('adminModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function saveAffiliateLink(id) {
+  const newLink = document.getElementById('newLink').value.trim();
+  if (!newLink) { alert('กรุณาใส่ลิ้งค์'); return; }
+  const plan = INSURANCE_DATA.plans.find(p => p.id === id);
+  if (plan) {
+    plan.affiliateLink = newLink;
+    closeAdminModalDirect();
+    filterPlans();
+  }
+}
+
+function closeAdminModal(e) { if (e.target === e.currentTarget) closeAdminModalDirect(); }
+function closeAdminModalDirect() {
+  document.getElementById('adminModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ============================================================
+// TRACKING (optional)
+// ============================================================
+function trackClick(planId) {
+  console.log('[Affiliate Click]', planId, new Date().toISOString());
+}
+</script>
+
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
